@@ -1,4 +1,4 @@
-# 🧩 8-Puzzle Simulator
+# 8-Puzzle Simulator
 
 Simulador interativo do clássico **8-Puzzle** (quebra-cabeça deslizante 3×3) desenvolvido em **C**, com suporte a modo de jogo manual e resolução automática por inteligência artificial.
 
@@ -7,7 +7,7 @@ Simulador interativo do clássico **8-Puzzle** (quebra-cabeça deslizante 3×3) 
 
 ---
 
-## 📋 Sobre o Projeto
+## Sobre o Projeto
 
 O **8-Puzzle** é um quebra-cabeça com 8 peças numeradas (1–8) dispostas em uma grade 3×3, com uma célula vazia. O objetivo é deslizar as peças até atingir a configuração final:
 
@@ -25,7 +25,7 @@ O projeto oferece dois modos: jogar manualmente ou deixar a IA resolver usando a
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **Modo Usuário:** jogue manualmente, digitando o número da peça que deseja mover
 - **Modo IA:** escolha entre dois algoritmos para resolver automaticamente o puzzle
@@ -35,7 +35,7 @@ O projeto oferece dois modos: jogar manualmente ou deixar a IA resolver usando a
 
 ---
 
-## 🤖 Algoritmos de Busca
+## Algoritmos de Busca
 
 ### BFS — Busca em Largura *(Breadth-First Search)*
 - Utiliza uma **fila (FIFO)**
@@ -51,7 +51,7 @@ O projeto oferece dois modos: jogar manualmente ou deixar a IA resolver usando a
 
 ---
 
-## 🗂️ Estrutura do Código
+## Estrutura do Código
 
 ```
 8puzzle.c
@@ -82,7 +82,7 @@ O projeto oferece dois modos: jogar manualmente ou deixar a IA resolver usando a
 
 ---
 
-## 🚀 Como compilar e executar
+## Como compilar e executar
 
 ### Pré-requisitos
 - Compilador C (GCC recomendado)
@@ -107,7 +107,7 @@ gcc -o 8puzzle 8puzzle.c
 
 ---
 
-## 🎮 Como jogar
+## Como jogar
 
 1. Ao iniciar, um tabuleiro aleatório é gerado automaticamente
 2. Escolha uma opção no menu principal:
@@ -118,7 +118,7 @@ gcc -o 8puzzle 8puzzle.c
 
 ---
 
-## ⚙️ Detalhes Técnicos
+## Detalhes Técnicos
 
 | Parâmetro | Valor |
 |-----------|-------|
