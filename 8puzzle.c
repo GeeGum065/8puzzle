@@ -4,12 +4,7 @@
  *       Projeto Integrador 2025
  * ============================================
  *
- * Integrantes:
- *   Alice de Aguiar Pasolini         - RA: 25012938
- *   Enzo de Oliveira Guerra da Silva - RA: 25007153
- *   Guilherme Luis Cintra dos Santos - RA: 25004996
- *   Lavinia Oliveira dos Santos      - RA: 25894981
- *
+
  * ============================================
  */
 
